@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Carousel Example</title>
+  <link rel="stylesheet" href="image.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Carousel Start -->
+  <div id="carouselExampleIndicators" class="carousel slide " data-bs-ride="carousel">
+    <!-- Indicators -->
+    <div class="carousel-indicators ">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active " data-bs-interval="5000">
+        <img src="./assets/img3" class="d-block w-100 " height="800px" alt="Slide 1">
+        <div class="carousel-caption d-none d-md-block ">
+          <h2 class="display-1 fw-bold">
+            <img src="./idGyaH0xtY_logos.png"  height="500px" width="500px" alt="Logo">
+          <h2>To Make Jaffna The Next Silicon Valley.</h2>
+          <a class="btn btn-success btn-lg" href="https://www.yarlithub.org/" role="button">Join Us</a>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="carousel-item" data-bs-interval="3000">
+        <img src="./assets/img1.jpg" class="d-block w-100" height="800px" alt="Slide 2">
+        <div class="carousel-caption d-none d-md-block">
+          <h2>Yarl IT Hub is a non-profit organization that fosters technology, innovation, and entrepreneurship in the Jaffna community by providing education, support, and resources. It operates through initiatives like the Uki Technology School for skill development, the Yarl Geek Challenge for competition, and a coworking space called Kalam. <h2>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="carousel-item" data-bs-interval="3000">
+        <img src="./assets/img2.jpg" class="d-block w-100" height="800px" alt="Slide 3">
+        <div class="carousel-caption d-none d-md-block">
+          <h3>A community that dreams of making Northern Sri Lanka into an innovation hub.</h3>
+        </div>
+      </div>
+    </div>
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  </div>
+  <!-- Carousel End -->
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
